@@ -11,7 +11,7 @@
 // Paddle の client-side token（live_…）。ページに載せて公開するもので、秘密ではない。
 // TouchRotator・Profilink と同じ Paddle アカウントで売るなら、Profilink の buy.js と同じ値。
 const PADDLE_TOKEN = "live_caa95e53994f8145b0400f7618d";
-// Windowfit（98 円・買い切り）の価格 ID（pri_…）。Paddle で Windowfit の商品と価格を作ったら入れる。
+// Windowfit（100 円・買い切り）の価格 ID（pri_…）。Paddle で Windowfit の商品と価格を作ったら入れる。
 const PADDLE_PRICE = "pri_01m81n321b93dwxnnpxxbe7yha";
 // ▲▲▲ 要設定ここまで ▲▲▲
 // ページの言語（<html lang>）。英語のページでは購入画面と購入後のページも英語にする。
